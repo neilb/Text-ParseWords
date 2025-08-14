@@ -7,7 +7,7 @@ WriteMakefile1(
     VERSION_FROM => "lib/Text/ParseWords.pm",
     ABSTRACT_FROM => 'lib/Text/ParseWords.pm',
     AUTHOR        => 'Alexandr Ciornii <alexchorny'.'@gmail.com>',
-    INSTALLDIRS => 'perl',
+    INSTALLDIRS => ($] < 5.011 ? 'perl' : 'site'),
     'LICENSE'		=> 'perl',
     'MIN_PERL_VERSION' => 5.006,
     PREREQ_PM    => {
